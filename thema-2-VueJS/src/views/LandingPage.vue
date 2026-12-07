@@ -5,7 +5,7 @@ import WeddingGift from './WeddingGift.vue';
 import NavbarView from './NavbarView.vue'
 import Carousel from './Carousel.vue';
 import TheGalery from './TheGalery.vue';
-import TheReservasi from './TheReservasi.vue'
+import TheReservasi from './TheReservasiTest.vue'
 import TheAuthComments from '@/components/TheAuthComments.vue';
 
 </script>
