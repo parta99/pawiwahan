@@ -73,6 +73,7 @@
     methods: {
       submitForm() {
         this.loading = true;
+        // buat google script untuk menampung hasil reservasi
         const scriptURL = 'url script google sheet';
         const form = this.$refs.form;
   
