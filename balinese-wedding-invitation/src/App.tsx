@@ -16,6 +16,7 @@ import { EventsSection } from './components/EventsSection';
 import { StoryGallerySection } from './components/StoryGallerySection';
 import { WishesSection } from './components/WishesSection';
 import { WEDDING_DATA } from './data/weddingData';
+import { publicAssetUrl } from './utils/assetUrl';
 import { rindikPlayer } from './utils/rindikAudio';
 
 function getGuestNameFromUrl(): string {
@@ -67,7 +68,7 @@ export function App() {
       {/* Top Editorial Hero Banner */}
       <header className="relative min-h-[82vh] flex items-end justify-center overflow-hidden px-4 pb-16 pt-24">
         <img
-          src="/images/hero-bali-gate.jpg"
+          src={publicAssetUrl('images/hero-bali-gate.jpg')}
           alt="Candi Bentar Puri Ubud"
           className="absolute inset-0 h-full w-full object-cover object-center"
         />
