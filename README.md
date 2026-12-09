@@ -25,7 +25,7 @@ Website undangan pernikahan digital bertema adat Bali (*Manusa Yadnya Pawiwahan*
   - Pembaruan daftar ucapan dan statistik kehadiran (`Total Ucapan`, `Hadir`, `Masih Ragu`, `Berhalangan`) secara *real-time* via `onSnapshot`.
   - Pencarian, filter status kehadiran, inspirasi ucapan cepat khas Bali, serta tombol reaksi **Rahayu / Aamiin**.
   - Tombol **Hubungkan Firebase** langsung di UI untuk uji coba cepat tanpa mengubah kode, atau melalui file `.env`.
-  - Dilengkapi aturan keamanan [firestore.rules](firestore.rules) untuk memvalidasi skema, panjang teks, konsistensi RSVP, dan proteksi increment `blessings`.
+  - Dilengkapi aturan keamanan [firestore.rules](balinese-wedding-invitation/firestore.rules) untuk memvalidasi skema, panjang teks, konsistensi RSVP, dan proteksi increment `blessings`.
 
 ## Teknologi
 
@@ -100,7 +100,7 @@ balinese-wedding-invitation/
 
 ## Menghubungkan ke Firebase Firestore & Hosting
 
-Secara bawaan aplikasi berjalan dalam **Mode Demo Lokal** (menyimpan ucapan di `localStorage` browser). Untuk mengaktifkan penyimpanan *real-time* di **Cloud Firestore** serta deploy ke **Firebase Hosting**, ikuti langkah lengkap di [FIREBASE_SETUP.md](FIREBASE_SETUP.md):
+Secara bawaan aplikasi berjalan dalam **Mode Demo Lokal** (menyimpan ucapan di `localStorage` browser). Untuk mengaktifkan penyimpanan *real-time* di **Cloud Firestore** serta deploy ke **Firebase Hosting**, ikuti langkah lengkap di [FIREBASE_SETUP.md](balinese-wedding-invitation/FIREBASE_SETUP.md):
 
 1. Salin `.env.example` menjadi `.env` dan isi konfigurasi Web App Firebase Anda (`VITE_FIREBASE_API_KEY`, `VITE_FIREBASE_PROJECT_ID`, dll.), **atau** gunakan tombol **Hubungkan Firebase** di bagian Ucapan & Doa pada browser.
 2. Deploy aturan keamanan Firestore dan aplikasi Hosting:
@@ -114,7 +114,7 @@ Secara bawaan aplikasi berjalan dalam **Mode Demo Lokal** (menyimpan ucapan di `
 
 ## Kustomisasi Konten & Link Undangan
 
-- **Ubah data mempelai, jadwal, cerita, galeri, dan rekening hadiah:** edit [src/data/weddingData.ts](src/data/weddingData.ts).
+- **Ubah data mempelai, jadwal, cerita, galeri, dan rekening hadiah:** edit [src/data/weddingData.ts](balinese-wedding-invitation/src/data/weddingData.ts).
 - **Bagikan link personal untuk tamu:** tambahkan parameter `?to=Nama+Tamu` pada URL, misalnya:
   ```text
   https://domain-anda.web.app/?to=Bapak+Made+Surya+Sekeluarga
