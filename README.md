@@ -9,6 +9,117 @@
 [![Twitter ](https://badgen.net/badge/icon/twitter?icon=twitter&label)](https://twitter.com/@djna911)
 
 
+# Undangan Pernikahan Adat Bali — Pawiwahan Aditya & Ayu
+
+Website undangan pernikahan digital bertema adat Bali (*Manusa Yadnya Pawiwahan*) yang dilengkapi fitur **Ucapan, Doa Restu & RSVP real-time** menggunakan **Firebase Cloud Firestore** (dengan fallback otomatis ke **Mode Demo Lokal** berbasis `localStorage` sebelum kredensial Firebase dihubungkan).
+
+## Fitur Utama
+
+- **Sampul Gerbang Candi Bentar & Personalisasi Tamu** — Mendukung parameter URL `?to=Nama+Tamu` (atau `?tamu=` / `?guest=`) untuk menampilkan nama tamu secara otomatis pada sampul pembuka dan formulir ucapan.
+- **Alunan Musik Rindik Bali** — Sintesis audio pentatonik (*Rindik*) menggunakan Web Audio API langsung di browser dengan tombol kontrol `Rindik On/Off`, tanpa ketergantungan berkas MP3 eksternal.
+- **Mantra Pembuka & Profil Mempelai** — Kutipan *Rg Veda X.85.42*, profil kedua mempelai, silsilah keluarga, serta Banjar asal.
+- **Rangkaian Acara & Hitung Mundur** — Countdown langsung menuju hari Pawiwahan, detail jadwal *Mepamit & Pawiwahan* serta *Resepsi*, tautan Google Maps, dan tombol **Simpan ke Kalender** (Google Calendar).
+- **Kisah Kasih & Galeri Lightbox** — Linimasa perjalanan pasangan dan galeri foto bernuansa Bali dengan pratinjau modal *lightbox*.
+- **Amplop Digital & Tanda Kasih** — Daftar rekening bank dan alamat pengiriman kado dengan tombol salin satu klik.
+- **Buku Tamu: Ucapan, Doa & RSVP (Firebase Firestore)** —
+  - Pembaruan daftar ucapan dan statistik kehadiran (`Total Ucapan`, `Hadir`, `Masih Ragu`, `Berhalangan`) secara *real-time* via `onSnapshot`.
+  - Pencarian, filter status kehadiran, inspirasi ucapan cepat khas Bali, serta tombol reaksi **Rahayu / Aamiin**.
+  - Tombol **Hubungkan Firebase** langsung di UI untuk uji coba cepat tanpa mengubah kode, atau melalui file `.env`.
+  - Dilengkapi aturan keamanan [firestore.rules](firestore.rules) untuk memvalidasi skema, panjang teks, konsistensi RSVP, dan proteksi increment `blessings`.
+
+## Teknologi
+
+- **React 19** + **TypeScript**
+- **Vite 6** + **Tailwind CSS v4**
+- **Firebase Web SDK v11** (Cloud Firestore Modular API)
+- **Lucide React** (ikon)
+
+## Struktur Proyek
+
+```text
+balinese-wedding-invitation/
+├── public/
+│   └── images/
+│       ├── hero-bali-gate.jpg
+│       ├── bali-gebyok-ceremony.jpg
+│       └── bali-songket-jepun.jpg
+├── src/
+│   ├── components/
+│   │   ├── BaliOrnaments.tsx
+│   │   ├── CountdownTimer.tsx
+│   │   ├── CoupleSection.tsx
+│   │   ├── CoverGate.tsx
+│   │   ├── DigitalGiftSection.tsx
+│   │   ├── EventsSection.tsx
+│   │   ├── FirebaseSetupModal.tsx
+│   │   ├── StoryGallerySection.tsx
+│   │   └── WishesSection.tsx
+│   ├── data/
+│   │   └── weddingData.ts
+│   ├── lib/
+│   │   └── firebase.ts
+│   ├── services/
+│   │   └── wishesService.ts
+│   ├── types/
+│   │   └── wedding.ts
+│   ├── utils/
+│   │   └── rindikAudio.ts
+│   ├── App.tsx
+│   ├── index.css
+│   └── main.tsx
+├── .env.example
+├── .gitignore
+├── firebase.json
+├── FIREBASE_SETUP.md
+├── firestore.indexes.json
+├── firestore.rules
+├── index.html
+├── package.json
+├── tsconfig.json
+└── vite.config.ts
+```
+
+## Menjalankan Secara Lokal
+
+1. Masuk ke direktori proyek dan pasang dependensi:
+   ```bash
+   npm install
+   ```
+2. Jalankan server pengembangan:
+   ```bash
+   npm run dev
+   ```
+3. Untuk build produksi:
+   ```bash
+   npm run build
+   ```
+4. Untuk meninjau hasil build produksi secara lokal:
+   ```bash
+   npm run preview
+   ```
+
+## Menghubungkan ke Firebase Firestore & Hosting
+
+Secara bawaan aplikasi berjalan dalam **Mode Demo Lokal** (menyimpan ucapan di `localStorage` browser). Untuk mengaktifkan penyimpanan *real-time* di **Cloud Firestore** serta deploy ke **Firebase Hosting**, ikuti langkah lengkap di [FIREBASE_SETUP.md](FIREBASE_SETUP.md):
+
+1. Salin `.env.example` menjadi `.env` dan isi konfigurasi Web App Firebase Anda (`VITE_FIREBASE_API_KEY`, `VITE_FIREBASE_PROJECT_ID`, dll.), **atau** gunakan tombol **Hubungkan Firebase** di bagian Ucapan & Doa pada browser.
+2. Deploy aturan keamanan Firestore dan aplikasi Hosting:
+   ```bash
+   npx -y firebase-tools@latest login
+   npx -y firebase-tools@latest use --add
+   npx -y firebase-tools@latest deploy --only firestore:rules
+   npm run build
+   npx -y firebase-tools@latest deploy --only hosting
+   ```
+
+## Kustomisasi Konten & Link Undangan
+
+- **Ubah data mempelai, jadwal, cerita, galeri, dan rekening hadiah:** edit [src/data/weddingData.ts](src/data/weddingData.ts).
+- **Bagikan link personal untuk tamu:** tambahkan parameter `?to=Nama+Tamu` pada URL, misalnya:
+  ```text
+  https://domain-anda.web.app/?to=Bapak+Made+Surya+Sekeluarga
+  ```
+
 
 
 

@@ -28,3 +28,27 @@ coverage
 *.sw?
 *.txt
 *.tsbuildinfo
+
+# Build outputs
+dist/
+dist-ssr/
+
+# Environment variables (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+*.local
+
+# Firebase CLI & emulator artifacts
+.firebase/
+firebase-debug.log*
+firestore-debug.log*
+ui-debug.log*
+.firebaserc
+
+# Editor & OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db

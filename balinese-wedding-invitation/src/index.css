@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --color-bali-obsidian: #15100c;
+  --color-bali-ebony: #1f1712;
+  --color-bali-teak: #2b2018;
+  --color-bali-gold: #d4a359;
+  --color-bali-gold-light: #f0cf94;
+  --color-bali-sand: #f5efe6;
+  --color-bali-muted: #c2b5a3;
+  --color-bali-maroon: #6e2420;
+  --color-bali-emerald: #1f4739;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #15100c;
+    color: #f5efe6;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Subtle Balinese Poleng & Patra inspired micro-pattern */
+.bg-bali-pattern {
+  background-image:
+    radial-gradient(circle at 25% 25%, rgba(212, 163, 89, 0.06) 1px, transparent 1px),
+    radial-gradient(circle at 75% 75%, rgba(212, 163, 89, 0.04) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.bali-gold-gradient {
+  background: linear-gradient(135deg, #f3d79e 0%, #d4a359 48%, #a97835 100%);
+}
+
+.bali-card-surface {
+  background: linear-gradient(180deg, rgba(38, 28, 21, 0.88) 0%, rgba(25, 18, 13, 0.94) 100%);
+  border: 1px solid rgba(212, 163, 89, 0.22);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+}
+
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(2deg);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+@keyframes fadeUpIn {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUpIn 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #15100c;
+}
+::-webkit-scrollbar-thumb {
+  background: #4d3b2b;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #d4a359;
+}
