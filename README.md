@@ -9,12 +9,7 @@
 [![Twitter ](https://badgen.net/badge/icon/twitter?icon=twitter&label)](https://twitter.com/@djna911)
 
 
-# Demo 
- > for view
-Thema 1 site is published at [Thema 1](https://pawiwahan-dejon-eka.netlify.app/) :innocent:
 
- > for view
-Thema 2 site is published at [Thema 2 prismatic ](https://pawiwahan-prismatic-taupe.vercel.app/).
 
 
 
