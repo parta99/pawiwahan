@@ -1,6 +1,7 @@
 import React from 'react';
 import { MailOpen, MapPin, CalendarHeart } from 'lucide-react';
 import { WEDDING_DATA } from '../data/weddingData';
+import { publicAssetUrl } from '../utils/assetUrl';
 import { CandiBentarDivider, CornerPatra, FrangipaniBlossom } from './BaliOrnaments';
 
 interface CoverGateProps {
@@ -13,7 +14,7 @@ export const CoverGate: React.FC<CoverGateProps> = ({ guestName, onOpen }) => {
     <section className="relative min-h-screen w-full flex items-center justify-center overflow-hidden px-4 py-12">
       {/* Background image */}
       <img
-        src="/images/hero-bali-gate.jpg"
+        src={publicAssetUrl('images/hero-bali-gate.jpg')}
         alt="Gerbang Candi Bentar Bali saat senja keemasan"
         className="absolute inset-0 h-full w-full object-cover object-center scale-105"
       />

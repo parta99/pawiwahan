@@ -1,3 +1,5 @@
+import { publicAssetUrl } from '../utils/assetUrl';
+
 export const WEDDING_DATA = {
   mantra: {
     sanskrit:
@@ -85,17 +87,17 @@ export const WEDDING_DATA = {
   ],
   gallery: [
     {
-      src: '/images/hero-bali-gate.jpg',
+      src: publicAssetUrl('images/hero-bali-gate.jpg'),
       title: 'Candi Bentar Ubud',
       caption: 'Gerbang suci tempat kedua keluarga menyatukan doa di pagi Ubud.',
     },
     {
-      src: '/images/bali-gebyok-ceremony.jpg',
+      src: publicAssetUrl('images/bali-gebyok-ceremony.jpg'),
       title: 'Bale & Gebyok Ukiran',
       caption: 'Kehangatan cahaya lampu tembaga dan harum bunga kamboja menjelang senja.',
     },
     {
-      src: '/images/bali-songket-jepun.jpg',
+      src: publicAssetUrl('images/bali-songket-jepun.jpg'),
       title: 'Songket & Bunga Jepun',
       caption: 'Wastra tenun benang emas berpadu kesederhanaan canang sari dan bunga jepun.',
     },

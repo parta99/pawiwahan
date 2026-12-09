@@ -1,6 +1,7 @@
 import React from 'react';
 import { MapPin } from 'lucide-react';
 import { WEDDING_DATA } from '../data/weddingData';
+import { publicAssetUrl } from '../utils/assetUrl';
 import { CandiBentarDivider, CornerPatra, FrangipaniBlossom } from './BaliOrnaments';
 
 export const CoupleSection: React.FC = () => {
@@ -44,7 +45,7 @@ export const CoupleSection: React.FC = () => {
             <CornerPatra className="absolute top-3 left-3 w-8 h-8 text-[#d4a359] z-10" />
             <div className="relative h-64 sm:h-72 overflow-hidden">
               <img
-                src="/images/bali-gebyok-ceremony.jpg"
+                src={publicAssetUrl('images/bali-gebyok-ceremony.jpg')}
                 alt="Nuansa ukiran Gebyok Bali untuk mempelai pria"
                 className="w-full h-full object-cover object-center transition duration-700 hover:scale-105"
               />
@@ -80,7 +81,7 @@ export const CoupleSection: React.FC = () => {
             <CornerPatra className="absolute top-3 right-3 w-8 h-8 text-[#d4a359] rotate-90 z-10" />
             <div className="relative h-64 sm:h-72 overflow-hidden">
               <img
-                src="/images/bali-songket-jepun.jpg"
+                src={publicAssetUrl('images/bali-songket-jepun.jpg')}
                 alt="Songket Bali dan bunga jepun untuk mempelai wanita"
                 className="w-full h-full object-cover object-center transition duration-700 hover:scale-105"
               />
