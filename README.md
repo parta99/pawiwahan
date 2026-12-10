@@ -5,7 +5,7 @@
 [![Commit Count](https://flat.badgen.net/github/commits/parta99/pawiwahan/main)](https://github.com/parta99/pawiwahan)
 [![Netlify Status](https://api.netlify.com/api/v1/badges/6324e7f5-1c96-4b61-9e09-95aaf3e3db9d/deploy-status)](https://pawiwahan-dejon-eka.netlify.app/)
 [![Licences ](https://badgen.net/badge/license/MIT/purple)](https://github.com/parta99/pawiwahan/blob/main/thema-1/LICENSE)
-[![Defaul Branch ](https://badgen.net/github/checks/nodejs/node)](https://github.com/parta99/parta99.github.io)
+![GitHub branch status](https://img.shields.io/github/checks-status/parta99/pawiwahan/main?style=for-the-badge)
 [![Twitter ](https://badgen.net/badge/icon/twitter?icon=twitter&label)](https://twitter.com/@djna911)
 
 
