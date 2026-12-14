@@ -83,19 +83,19 @@ export const FirebaseSetupModal: React.FC<FirebaseSetupModalProps> = ({
       aria-modal="true"
     >
       <div
-        className="w-full max-w-lg rounded-3xl border border-[#d4a359]/40 bg-[#1a130e] p-6 sm:p-8 shadow-2xl max-h-[90vh] overflow-y-auto"
+        className="w-full max-w-lg rounded-3xl border border-bali-gold/40 bg-[#1a130e] p-6 sm:p-8 shadow-2xl max-h-[90vh] overflow-y-auto"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-start justify-between gap-4">
           <div className="flex items-center gap-2.5">
-            <div className="rounded-xl bg-[#d4a359]/15 p-2 text-[#d4a359]">
+            <div className="rounded-xl bg-bali-gold/15 p-2 text-bali-gold">
               <Flame className="w-5 h-5" />
             </div>
             <div>
               <h3 className="font-serif text-2xl font-semibold text-[#f8efe3]">
                 Koneksi Cloud Firestore
               </h3>
-              <p className="text-xs text-[#c2b5a3]">
+              <p className="text-xs text-bali-muted">
                 Simpan ucapan doa secara real-time di database Firebase Anda.
               </p>
             </div>
@@ -104,14 +104,14 @@ export const FirebaseSetupModal: React.FC<FirebaseSetupModalProps> = ({
             type="button"
             onClick={onClose}
             aria-label="Tutup modal konfigurasi"
-            className="rounded-full p-1.5 text-[#c2b5a3] hover:bg-white/10 cursor-pointer"
+            className="rounded-full p-1.5 text-bali-muted hover:bg-white/10 cursor-pointer"
           >
             <X className="w-5 h-5" />
           </button>
         </div>
 
-        <div className="mt-5 rounded-2xl border border-[#d4a359]/20 bg-[#120d09] p-4 text-xs text-[#d6c8b4] space-y-1.5">
-          <p className="font-semibold text-[#f0cf94] flex items-center gap-1.5">
+        <div className="mt-5 rounded-2xl border border-bali-gold/20 bg-[#120d09] p-4 text-xs text-[#d6c8b4] space-y-1.5">
+          <p className="font-semibold text-bali-gold-light flex items-center gap-1.5">
             <Database className="w-3.5 h-3.5" />
             Cara Menghubungkan:
           </p>
@@ -119,10 +119,10 @@ export const FirebaseSetupModal: React.FC<FirebaseSetupModalProps> = ({
             1. Buat proyek di Firebase Console &rarr; aktifkan <strong>Cloud Firestore</strong>.
           </p>
           <p>
-            2. Deploy file <code className="text-[#f0cf94]">firestore.rules</code> yang sudah disiapkan di proyek ini.
+            2. Deploy file <code className="text-bali-gold-light">firestore.rules</code> yang sudah disiapkan di proyek ini.
           </p>
           <p>
-            3. Salin konfigurasi Web App ke file <code className="text-[#f0cf94]">.env</code> atau tempel di bawah ini untuk uji coba langsung.
+            3. Salin konfigurasi Web App ke file <code className="text-bali-gold-light">.env</code> atau tempel di bawah ini untuk uji coba langsung.
           </p>
         </div>
 
@@ -136,12 +136,12 @@ export const FirebaseSetupModal: React.FC<FirebaseSetupModalProps> = ({
               value={jsonPaste}
               onChange={(e) => setJsonPaste(e.target.value)}
               placeholder='{ apiKey: "...", projectId: "...", appId: "..." }'
-              className="flex-1 rounded-xl border border-[#d4a359]/25 bg-[#120d09] px-3 py-2 text-xs text-[#f5efe6] placeholder:text-[#7c6e5d] focus:border-[#d4a359] focus:outline-none"
+              className="flex-1 rounded-xl border border-bali-gold/25 bg-[#120d09] px-3 py-2 text-xs text-bali-sand placeholder:text-[#7c6e5d] focus:border-bali-gold focus:outline-none"
             />
             <button
               type="button"
               onClick={handleParseJson}
-              className="self-start rounded-xl border border-[#d4a359]/40 bg-[#271d15] px-3 py-2 text-xs font-medium text-[#f0cf94] hover:bg-[#35271c] cursor-pointer"
+              className="self-start rounded-xl border border-bali-gold/40 bg-[#271d15] px-3 py-2 text-xs font-medium text-bali-gold-light hover:bg-[#35271c] cursor-pointer"
             >
               Isi Otomatis
             </button>
@@ -158,7 +158,7 @@ export const FirebaseSetupModal: React.FC<FirebaseSetupModalProps> = ({
               value={apiKey}
               onChange={(e) => setApiKey(e.target.value)}
               placeholder="AIzaSy..."
-              className="mt-1 w-full rounded-xl border border-[#d4a359]/25 bg-[#120d09] px-3.5 py-2.5 text-sm text-[#f5efe6] placeholder:text-[#7c6e5d] focus:border-[#d4a359] focus:outline-none"
+              className="mt-1 w-full rounded-xl border border-bali-gold/25 bg-[#120d09] px-3.5 py-2.5 text-sm text-bali-sand placeholder:text-[#7c6e5d] focus:border-bali-gold focus:outline-none"
             />
           </div>
 
@@ -171,7 +171,7 @@ export const FirebaseSetupModal: React.FC<FirebaseSetupModalProps> = ({
               value={projectId}
               onChange={(e) => setProjectId(e.target.value)}
               placeholder="pawiwahan-aditya-ayu"
-              className="mt-1 w-full rounded-xl border border-[#d4a359]/25 bg-[#120d09] px-3.5 py-2.5 text-sm text-[#f5efe6] placeholder:text-[#7c6e5d] focus:border-[#d4a359] focus:outline-none"
+              className="mt-1 w-full rounded-xl border border-bali-gold/25 bg-[#120d09] px-3.5 py-2.5 text-sm text-bali-sand placeholder:text-[#7c6e5d] focus:border-bali-gold focus:outline-none"
             />
           </div>
 
@@ -185,7 +185,7 @@ export const FirebaseSetupModal: React.FC<FirebaseSetupModalProps> = ({
                 value={authDomain}
                 onChange={(e) => setAuthDomain(e.target.value)}
                 placeholder="project-id.firebaseapp.com"
-                className="mt-1 w-full rounded-xl border border-[#d4a359]/25 bg-[#120d09] px-3.5 py-2 text-xs text-[#f5efe6] placeholder:text-[#7c6e5d] focus:border-[#d4a359] focus:outline-none"
+                className="mt-1 w-full rounded-xl border border-bali-gold/25 bg-[#120d09] px-3.5 py-2 text-xs text-bali-sand placeholder:text-[#7c6e5d] focus:border-bali-gold focus:outline-none"
               />
             </div>
             <div>
@@ -197,7 +197,7 @@ export const FirebaseSetupModal: React.FC<FirebaseSetupModalProps> = ({
                 value={appId}
                 onChange={(e) => setAppId(e.target.value)}
                 placeholder="1:123456:web:abcdef"
-                className="mt-1 w-full rounded-xl border border-[#d4a359]/25 bg-[#120d09] px-3.5 py-2 text-xs text-[#f5efe6] placeholder:text-[#7c6e5d] focus:border-[#d4a359] focus:outline-none"
+                className="mt-1 w-full rounded-xl border border-bali-gold/25 bg-[#120d09] px-3.5 py-2 text-xs text-bali-sand placeholder:text-[#7c6e5d] focus:border-bali-gold focus:outline-none"
               />
             </div>
           </div>
