@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="dusk" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2b2242" />
+      <stop offset="55%" stop-color="#5639af" stop-opacity="0.78" />
+      <stop offset="100%" stop-color="#f2a7b8" />
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.48" r="0.5">
+      <stop offset="0%" stop-color="#ffe7d1" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#5639af" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#dusk)" />
+  <rect width="1200" height="675" fill="url(#glow)" />
+  <!-- Tree canopy framing -->
+  <path d="M0 0 L340 0 C260 120 180 210 120 340 L0 340 Z" fill="#201934" opacity="0.65" />
+  <path d="M1200 0 L860 0 C940 120 1020 210 1080 340 L1200 340 Z" fill="#201934" opacity="0.65" />
+  <!-- String Fairy Lights -->
+  <path d="M80 120 Q600 220 1120 110" stroke="#ffd8b8" stroke-width="2" opacity="0.6" />
+  <circle cx="220" cy="146" r="7" fill="#fff5d6" />
+  <circle cx="370" cy="166" r="8" fill="#fff5d6" />
+  <circle cx="520" cy="176" r="7" fill="#fff5d6" />
+  <circle cx="680" cy="175" r="8" fill="#fff5d6" />
+  <circle cx="830" cy="160" r="7" fill="#fff5d6" />
+  <circle cx="980" cy="138" r="8" fill="#fff5d6" />
+  <!-- Garden Pathway Perspective -->
+  <polygon points="430,675 770,675 638,440 562,440" fill="#e9dcd9" opacity="0.32" />
+  <path d="M0 500 Q300 450 562 470 L430 675 L0 675 Z" fill="#241c38" opacity="0.88" />
+  <path d="M1200 500 Q900 450 638 470 L770 675 L1200 675 Z" fill="#241c38" opacity="0.88" />
+  <!-- Walking Couple holding hands -->
+  <circle cx="566" cy="322" r="24" fill="#231c35" />
+  <path d="M538 354 C554 348 584 352 590 388 L585 520 L542 520 Z" fill="#231c35" />
+  <circle cx="628" cy="336" r="22" fill="#322745" />
+  <path d="M604 366 C622 360 644 366 654 396 L682 522 L592 522 Z" fill="#fff7f3" />
+  <path d="M584 418 L606 420" stroke="#f7cfc9" stroke-width="8" stroke-linecap="round" />
+  <!-- Floating Petals -->
+  <ellipse cx="320" cy="390" rx="8" ry="4" transform="rotate(24 320 390)" fill="#ffd1dc" opacity="0.7" />
+  <ellipse cx="860" cy="360" rx="8" ry="4" transform="rotate(-18 860 360)" fill="#ffd1dc" opacity="0.7" />
+  <ellipse cx="740" cy="270" rx="7" ry="3.5" transform="rotate(40 740 270)" fill="#fff0f3" opacity="0.65" />
+</svg>

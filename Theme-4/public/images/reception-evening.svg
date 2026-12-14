@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#191632" />
+      <stop offset="65%" stop-color="#3b2b5e" />
+      <stop offset="100%" stop-color="#693e62" />
+    </linearGradient>
+    <radialGradient id="lamp" cx="0.5" cy="0.35" r="0.55">
+      <stop offset="0%" stop-color="#ffddad" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#191632" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#night)" />
+  <rect width="1200" height="675" fill="url(#lamp)" />
+  <!-- Glasshouse Geometric Frame -->
+  <path d="M120 675 L120 220 L600 60 L1080 220 L1080 675" stroke="#ffffff" stroke-opacity="0.16" stroke-width="4" />
+  <line x1="600" y1="60" x2="600" y2="260" stroke="#ffffff" stroke-opacity="0.1" stroke-width="2" />
+  <!-- Edison Fairy Lights Garlands -->
+  <path d="M120 210 Q360 290 600 220 Q840 290 1080 210" stroke="#ffd89e" stroke-width="2" opacity="0.65" />
+  <path d="M180 175 Q600 265 1020 175" stroke="#ffd89e" stroke-width="1.5" opacity="0.45" />
+  <g fill="#ffe9b8">
+    <circle cx="220" cy="238" r="10" /><circle cx="340" cy="256" r="12" /><circle cx="460" cy="248" r="10" />
+    <circle cx="600" cy="222" r="13" /><circle cx="740" cy="248" r="10" /><circle cx="860" cy="256" r="12" /><circle cx="980" cy="238" r="10" />
+  </g>
+  <!-- Reception Banquet Table -->
+  <rect x="210" y="470" width="780" height="205" rx="18" fill="#fcf6f2" />
+  <rect x="210" y="470" width="780" height="24" fill="#e6d3d6" />
+  <!-- Centerpiece Flowers & Candles -->
+  <ellipse cx="600" cy="456" rx="150" ry="26" fill="#5e7264" />
+  <circle cx="530" cy="444" r="24" fill="#f7c8d0" />
+  <circle cx="600" cy="434" r="30" fill="#ffffff" />
+  <circle cx="670" cy="444" r="24" fill="#f7c8d0" />
+  <circle cx="565" cy="452" r="18" fill="#be185d" opacity="0.7" />
+  <circle cx="635" cy="452" r="18" fill="#be185d" opacity="0.7" />
+  <!-- Glowing Candles -->
+  <rect x="380" y="410" width="14" height="60" rx="4" fill="#fff7ea" />
+  <ellipse cx="387" cy="398" rx="6" ry="11" fill="#ffd175" />
+  <rect x="806" y="410" width="14" height="60" rx="4" fill="#fff7ea" />
+  <ellipse cx="813" cy="398" rx="6" ry="11" fill="#ffd175" />
+  <!-- Wine Glasses -->
+  <path d="M310 470 L310 434 M296 470 L324 470 M294 405 C294 432 326 432 326 405 Z" stroke="#cbbcd2" stroke-width="3" fill="#ffffff" fill-opacity="0.35" />
+  <path d="M890 470 L890 434 M876 470 L904 470 M874 405 C874 432 906 432 906 405 Z" stroke="#cbbcd2" stroke-width="3" fill="#ffffff" fill-opacity="0.35" />
+</svg>

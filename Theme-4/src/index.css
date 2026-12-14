@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+.font-sacramento {
+  font-family: 'Sacramento', cursive;
+}
+
+.font-beau {
+  font-family: 'Beau Rivage', cursive;
+}
+
+.font-serif-editorial {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+@keyframes slow-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes fade-slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes gallery-fade {
+  from {
+    opacity: 0.45;
+    transform: scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-slow-spin {
+  animation: slow-spin 4s linear infinite;
+}
+
+.animate-fade-slide-up {
+  animation: fade-slide-up 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-gallery-fade {
+  animation: gallery-fade 0.45s ease-out both;
+}

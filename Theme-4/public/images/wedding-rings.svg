@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bgCream" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fdf7f2" />
+      <stop offset="55%" stop-color="#f6e7e6" />
+      <stop offset="100%" stop-color="#e8d6df" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7df9c" />
+      <stop offset="50%" stop-color="#d4a449" />
+      <stop offset="100%" stop-color="#a57622" />
+    </linearGradient>
+    <linearGradient id="velvet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6b4bb8" />
+      <stop offset="100%" stop-color="#3c2672" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bgCream)" />
+  <!-- Soft linen diagonal light -->
+  <polygon points="0,0 560,0 240,675 0,675" fill="#ffffff" opacity="0.45" />
+  <!-- Silk ribbon drape -->
+  <path d="M120 530 C320 440 480 570 720 470 C890 400 1020 460 1120 420" stroke="#e9c8cf" stroke-width="34" stroke-linecap="round" opacity="0.65" />
+  <path d="M120 530 C320 440 480 570 720 470 C890 400 1020 460 1120 420" stroke="#fff7f9" stroke-width="10" stroke-linecap="round" opacity="0.7" />
+  <!-- Velvet Ring Box -->
+  <rect x="330" y="210" width="210" height="190" rx="28" fill="url(#velvet)" />
+  <rect x="352" y="232" width="166" height="146" rx="20" fill="#2a1b52" opacity="0.55" />
+  <!-- Interlocking Gold Wedding Rings -->
+  <circle cx="575" cy="365" r="88" stroke="url(#gold)" stroke-width="18" />
+  <circle cx="575" cy="365" r="78" stroke="#fff4cc" stroke-width="2" opacity="0.75" />
+  <circle cx="675" cy="345" r="88" stroke="url(#gold)" stroke-width="18" />
+  <circle cx="675" cy="345" r="78" stroke="#fff4cc" stroke-width="2" opacity="0.75" />
+  <!-- Sparkling Diamond Accent -->
+  <polygon points="675,232 692,250 675,268 658,250" fill="#ffffff" stroke="#d9c6e8" stroke-width="2" />
+  <!-- White Orchids -->
+  <g transform="translate(820 260)">
+    <ellipse cx="0" cy="-42" rx="34" ry="44" fill="#ffffff" stroke="#e8dbe2" stroke-width="2" />
+    <ellipse cx="-44" cy="-6" rx="44" ry="30" transform="rotate(-15 -44 -6)" fill="#ffffff" stroke="#e8dbe2" stroke-width="2" />
+    <ellipse cx="44" cy="-6" rx="44" ry="30" transform="rotate(15 44 -6)" fill="#ffffff" stroke="#e8dbe2" stroke-width="2" />
+    <ellipse cx="-26" cy="40" rx="30" ry="38" transform="rotate(20 -26 40)" fill="#fff8fa" stroke="#e8dbe2" stroke-width="2" />
+    <ellipse cx="26" cy="40" rx="30" ry="38" transform="rotate(-20 26 40)" fill="#fff8fa" stroke="#e8dbe2" stroke-width="2" />
+    <circle cx="0" cy="4" r="15" fill="#f3a8be" />
+    <circle cx="0" cy="4" r="6" fill="#ffd97d" />
+  </g>
+  <!-- Eucalyptus leaves -->
+  <ellipse cx="250" cy="210" rx="46" ry="20" transform="rotate(-30 250 210)" fill="#8aa395" opacity="0.75" />
+  <ellipse cx="290" cy="170" rx="36" ry="16" transform="rotate(-10 290 170)" fill="#9cb5a7" opacity="0.75" />
+</svg>

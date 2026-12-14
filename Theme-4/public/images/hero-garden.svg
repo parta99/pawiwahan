@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#352949" />
+      <stop offset="48%" stop-color="#7c416b" />
+      <stop offset="100%" stop-color="#eab2a0" />
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.56" r="0.45">
+      <stop offset="0%" stop-color="#fff4db" stop-opacity="0.95" />
+      <stop offset="50%" stop-color="#f7b2a1" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#7c416b" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="arch" x1="600" y1="70" x2="600" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f6e6d5" />
+      <stop offset="100%" stop-color="#c9a59b" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#sky)" />
+  <rect width="1200" height="675" fill="url(#sun)" />
+  <!-- Soft bokeh lights -->
+  <circle cx="180" cy="150" r="52" fill="#ffe7d6" opacity="0.14" />
+  <circle cx="990" cy="190" r="68" fill="#ffe7d6" opacity="0.12" />
+  <circle cx="320" cy="290" r="24" fill="#fff5eb" opacity="0.22" />
+  <circle cx="880" cy="310" r="30" fill="#fff5eb" opacity="0.2" />
+  <circle cx="240" cy="480" r="44" fill="#ffc4cb" opacity="0.16" />
+  <circle cx="950" cy="460" r="38" fill="#ffc4cb" opacity="0.18" />
+  <!-- Distant garden hills -->
+  <path d="M0 540 Q320 480 620 530 T1200 510 L1200 675 L0 675 Z" fill="#2a1f36" opacity="0.55" />
+  <path d="M0 585 Q380 545 760 580 T1200 565 L1200 675 L0 675 Z" fill="#1e1529" opacity="0.82" />
+  <!-- Floral Arch -->
+  <path d="M380 620 L380 280 C380 150 480 88 600 88 C720 88 820 150 820 280 L820 620" stroke="url(#arch)" stroke-width="14" stroke-linecap="round" opacity="0.88" />
+  <path d="M398 620 L398 286 C398 168 488 106 600 106 C712 106 802 168 802 286 L802 620" stroke="#fff4ec" stroke-width="4" stroke-dasharray="6 8" opacity="0.55" />
+  <!-- Botanical Floral Clusters on Arch -->
+  <g opacity="0.92">
+    <ellipse cx="430" cy="175" rx="46" ry="22" transform="rotate(-32 430 175)" fill="#58695e" />
+    <ellipse cx="465" cy="145" rx="42" ry="18" transform="rotate(-15 465 145)" fill="#6f8274" />
+    <ellipse cx="770" cy="175" rx="46" ry="22" transform="rotate(32 770 175)" fill="#58695e" />
+    <ellipse cx="735" cy="145" rx="42" ry="18" transform="rotate(15 735 145)" fill="#6f8274" />
+    <circle cx="448" cy="158" r="24" fill="#fbe8e7" />
+    <circle cx="475" cy="136" r="18" fill="#f3b0c3" />
+    <circle cx="422" cy="182" r="16" fill="#fff7f4" />
+    <circle cx="752" cy="158" r="24" fill="#fbe8e7" />
+    <circle cx="725" cy="136" r="18" fill="#f3b0c3" />
+    <circle cx="778" cy="182" r="16" fill="#fff7f4" />
+    <circle cx="600" cy="92" r="26" fill="#fff5f3" />
+    <circle cx="572" cy="100" r="18" fill="#f2a7be" />
+    <circle cx="628" cy="100" r="18" fill="#f2a7be" />
+  </g>
+  <!-- Groom & Bride Romantic Silhouette -->
+  <!-- Groom -->
+  <circle cx="556" cy="316" r="29" fill="#231c35" />
+  <path d="M518 452 C518 394 528 354 556 354 C584 354 594 394 594 452 L584 620 L526 620 Z" fill="#231c35" />
+  <path d="M551 356 L561 356 L558 394 L554 394 Z" fill="#fff5f2" opacity="0.9" />
+  <!-- Bride -->
+  <circle cx="634" cy="332" r="26" fill="#2d2340" />
+  <path d="M652 320 C676 332 690 364 688 410" stroke="#fff3ef" stroke-width="18" stroke-linecap="round" opacity="0.35" />
+  <path d="M604 366 C604 352 652 352 658 370 L706 620 L578 620 Z" fill="#fff6f2" />
+  <path d="M598 460 Q644 480 688 460" stroke="#f0cbd3" stroke-width="2.5" opacity="0.8" />
+  <!-- Joined hands & bouquet -->
+  <circle cx="598" cy="436" r="20" fill="#fce4ea" />
+  <circle cx="590" cy="430" r="10" fill="#e984a2" />
+  <circle cx="606" cy="434" r="9" fill="#ffffff" />
+</svg>

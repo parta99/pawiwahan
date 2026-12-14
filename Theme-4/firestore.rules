@@ -1,0 +1,46 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Ucapan & Do'a tamu (publik bisa baca & kirim baru, tidak bisa hapus/edit milik orang lain)
+    match /comments/{commentId} {
+      allow read: if true;
+      allow create: if request.resource.data.keys().hasAll(['name', 'attendance', 'message', 'createdAt'])
+        && request.resource.data.name is string
+        && request.resource.data.name.size() >= 2
+        && request.resource.data.name.size() <= 80
+        && request.resource.data.attendance in ['hadir', 'berhalangan', 'ragu']
+        && request.resource.data.message is string
+        && request.resource.data.message.size() >= 2
+        && request.resource.data.message.size() <= 600;
+      allow update, delete: if false;
+    }
+
+    // Balasan komentar
+    match /comment_replies/{replyId} {
+      allow read: if true;
+      allow create: if request.resource.data.keys().hasAll(['commentId', 'name', 'message', 'createdAt'])
+        && request.resource.data.commentId is string
+        && request.resource.data.name is string
+        && request.resource.data.name.size() >= 2
+        && request.resource.data.name.size() <= 80
+        && request.resource.data.message is string
+        && request.resource.data.message.size() >= 2
+        && request.resource.data.message.size() <= 400;
+      allow update, delete: if false;
+    }
+
+    // Konfirmasi Kehadiran (RSVP)
+    match /rsvps/{rsvpId} {
+      allow read: if true;
+      allow create: if request.resource.data.keys().hasAll(['name', 'guestCount', 'status', 'createdAt'])
+        && request.resource.data.name is string
+        && request.resource.data.name.size() >= 2
+        && request.resource.data.name.size() <= 80
+        && request.resource.data.guestCount is int
+        && request.resource.data.guestCount >= 1
+        && request.resource.data.guestCount <= 10
+        && request.resource.data.status in ['hadir', 'berhalangan', 'ragu'];
+      allow update, delete: if false;
+    }
+  }
+}

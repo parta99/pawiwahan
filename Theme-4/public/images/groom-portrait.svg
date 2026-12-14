@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bgGroom" x1="0" y1="0" x2="600" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ece8f8" />
+      <stop offset="55%" stop-color="#f7edf2" />
+      <stop offset="100%" stop-color="#ebd7df" />
+    </linearGradient>
+    <linearGradient id="suit" x1="300" y1="320" x2="300" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#35374b" />
+      <stop offset="100%" stop-color="#202233" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bgGroom)" />
+  <circle cx="130" cy="140" r="95" fill="#ffffff" opacity="0.5" />
+  <circle cx="485" cy="170" r="70" fill="#d8cce8" opacity="0.45" />
+  <!-- Botanical foliage backdrop -->
+  <ellipse cx="110" cy="480" rx="90" ry="34" transform="rotate(-38 110 480)" fill="#8fa89a" opacity="0.45" />
+  <ellipse cx="495" cy="470" rx="85" ry="32" transform="rotate(35 495 470)" fill="#8fa89a" opacity="0.45" />
+  <!-- Groom Portrait Illustration -->
+  <!-- Neck & Face -->
+  <rect x="266" y="275" width="68" height="68" rx="22" fill="#eab99c" />
+  <ellipse cx="300" cy="212" rx="74" ry="86" fill="#f1c5aa" />
+  <!-- Hair -->
+  <path d="M224 202 C224 128 272 104 316 112 C356 118 378 156 374 204 C362 172 342 158 298 160 C260 162 238 178 224 202 Z" fill="#231c35" />
+  <!-- Gentle smile & brows -->
+  <path d="M262 198 Q272 193 282 198" stroke="#231c35" stroke-width="4" stroke-linecap="round" />
+  <path d="M318 198 Q328 193 338 198" stroke="#231c35" stroke-width="4" stroke-linecap="round" />
+  <circle cx="272" cy="212" r="5" fill="#231c35" />
+  <circle cx="328" cy="212" r="5" fill="#231c35" />
+  <path d="M282 250 Q300 264 318 250" stroke="#a6645a" stroke-width="4" stroke-linecap="round" />
+  <!-- Suit & Crisp White Shirt -->
+  <path d="M134 600 C138 430 188 346 268 334 L332 334 C412 346 462 430 466 600 Z" fill="url(#suit)" />
+  <polygon points="266,334 334,334 300,458" fill="#ffffff" />
+  <!-- Bowtie / Tie -->
+  <polygon points="282,348 318,348 308,366 292,366" fill="#5639af" />
+  <polygon points="292,366 308,366 312,440 300,454 288,440" fill="#5639af" />
+  <!-- White Orchid Boutonniere -->
+  <circle cx="356" cy="408" r="12" fill="#ffffff" />
+  <circle cx="356" cy="408" r="4" fill="#be185d" />
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="sunset" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#482c5c" />
+      <stop offset="48%" stop-color="#c2597c" />
+      <stop offset="100%" stop-color="#ffd1ab" />
+    </linearGradient>
+    <radialGradient id="sunOrb" cx="0.5" cy="0.5" r="0.38">
+      <stop offset="0%" stop-color="#fff8e3" stop-opacity="0.98" />
+      <stop offset="60%" stop-color="#ffb899" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#c2597c" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#sunset)" />
+  <rect width="1200" height="675" fill="url(#sunOrb)" />
+  <!-- Meadow horizon -->
+  <path d="M0 545 Q360 500 660 540 T1200 520 L1200 675 L0 675 Z" fill="#2c1d3d" opacity="0.65" />
+  <path d="M0 600 Q450 565 820 595 T1200 580 L1200 675 L0 675 Z" fill="#1b1227" opacity="0.9" />
+  <!-- Couple Forehead-to-Forehead Close Silhouette -->
+  <!-- Groom -->
+  <circle cx="536" cy="288" r="56" fill="#231936" />
+  <path d="M446 675 L462 418 C466 364 498 346 536 346 C566 346 588 370 594 422 L606 675 Z" fill="#231936" />
+  <!-- Bride -->
+  <circle cx="656" cy="300" r="52" fill="#2e2144" />
+  <path d="M684 276 C738 292 778 360 792 480" stroke="#fff2ef" stroke-width="32" stroke-linecap="round" opacity="0.34" />
+  <path d="M602 420 C606 368 632 354 662 354 C698 354 726 382 748 456 L776 675 L576 675 Z" fill="#fdf3ef" />
+  <!-- Soft Heart Spark -->
+  <circle cx="598" cy="276" r="6" fill="#fff7e6" opacity="0.9" />
+  <circle cx="290" cy="230" r="24" fill="#ffe7d6" opacity="0.22" />
+  <circle cx="910" cy="210" r="32" fill="#ffe7d6" opacity="0.18" />
+</svg>

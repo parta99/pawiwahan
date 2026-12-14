@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bgBride" x1="0" y1="0" x2="600" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fdf4f6" />
+      <stop offset="55%" stop-color="#f8e6ec" />
+      <stop offset="100%" stop-color="#e8d6ea" />
+    </linearGradient>
+    <linearGradient id="gown" x1="300" y1="330" x2="300" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f3e7ea" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bgBride)" />
+  <circle cx="470" cy="135" r="95" fill="#ffffff" opacity="0.55" />
+  <circle cx="120" cy="180" r="70" fill="#f5c6d6" opacity="0.38" />
+  <!-- Veil silhouette -->
+  <path d="M228 190 C168 270 154 430 164 600 L436 600 C446 430 432 270 372 190 Z" fill="#ffffff" opacity="0.58" />
+  <!-- Hair back -->
+  <ellipse cx="300" cy="196" rx="88" ry="92" fill="#2d2038" />
+  <!-- Neck & Face -->
+  <rect x="272" y="276" width="56" height="66" rx="20" fill="#f3c8b2" />
+  <ellipse cx="300" cy="216" rx="68" ry="82" fill="#f8d2be" />
+  <!-- Hair front -->
+  <path d="M232 204 C242 152 280 132 300 144 C320 132 358 152 368 204 C350 176 324 166 300 172 C276 166 250 176 232 204 Z" fill="#2d2038" />
+  <!-- Floral Hairpiece -->
+  <circle cx="356" cy="176" r="14" fill="#ffffff" />
+  <circle cx="342" cy="162" r="10" fill="#f4b2c4" />
+  <circle cx="366" cy="194" r="9" fill="#f4b2c4" />
+  <!-- Eyes & Gentle Smile -->
+  <path d="M266 202 Q276 197 284 202" stroke="#2d2038" stroke-width="3.5" stroke-linecap="round" />
+  <path d="M316 202 Q324 197 334 202" stroke="#2d2038" stroke-width="3.5" stroke-linecap="round" />
+  <circle cx="275" cy="216" r="4.5" fill="#2d2038" />
+  <circle cx="325" cy="216" r="4.5" fill="#2d2038" />
+  <circle cx="260" cy="234" r="10" fill="#f29db2" opacity="0.35" />
+  <circle cx="340" cy="234" r="10" fill="#f29db2" opacity="0.35" />
+  <path d="M284 252 Q300 264 316 252" stroke="#be556f" stroke-width="3.5" stroke-linecap="round" />
+  <!-- Ivory Lace Gown -->
+  <path d="M138 600 C150 436 198 346 272 334 L328 334 C402 346 450 436 462 600 Z" fill="url(#gown)" />
+  <path d="M260 342 Q300 388 340 342" stroke="#e4cfd5" stroke-width="3" />
+  <!-- Bridal Bouquet -->
+  <circle cx="300" cy="495" r="46" fill="#fbe8ee" />
+  <circle cx="282" cy="482" r="18" fill="#ffffff" />
+  <circle cx="318" cy="486" r="16" fill="#f4a8be" />
+  <circle cx="300" cy="508" r="18" fill="#ffffff" />
+  <circle cx="268" cy="505" r="12" fill="#8ca698" />
+  <circle cx="332" cy="505" r="12" fill="#8ca698" />
+</svg>
